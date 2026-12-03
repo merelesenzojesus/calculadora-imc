@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Calculadora IMC</h1>
+
+        <label for="altura">Ingresá tu altura (cm)</label>
+        <input type="number" id="altura" placeholder="Ejemplo: 170">
+
+        <label for="peso">Ingresá tu peso (kg)</label>
+        <input type="number" id="peso" placeholder="Ejemplo: 60">
+
+        <button onclick="calcular()">Calcular</button>
+        <button onclick="limpiar()">Limpiar</button>
+
+        <h2 id="resultado"></h2>
+    </div>
+
+    <footer>
+        <p>Alumno: Enzo Jesús Mereles</p>
+        <p>Curso: 4to Robótica</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
